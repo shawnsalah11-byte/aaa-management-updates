@@ -1,7 +1,7 @@
-version: 1.1.4
+version: 1.1.5
 files:
-  - url: AAA-Management-Setup-1.1.4.exe
-    sha512: H5en9K7R21ELVFForMKPUSbFFWG/EcE+WlGgNI+Y5jrluTqQM0a4BUxupz0jlg2mIzNF9qRhV1ZXRNeh9rnMoA==
-path: AAA-Management-Setup-1.1.4.exe
-sha512: H5en9K7R21ELVFForMKPUSbFFWG/EcE+WlGgNI+Y5jrluTqQM0a4BUxupz0jlg2mIzNF9qRhV1ZXRNeh9rnMoA==
-releaseDate: '2026-12-12T23:56:01.208Z'
+  - url: AAA-Management-Setup-1.1.5.exe
+    sha512: /eF7ZO4mqX992FELigY0b7qsTkB58HlPyTKA4kEgXOz577EXUseMi39UNQQDaGTGjm8+QUFlW2Pzxw9itctYKQ==
+path: AAA-Management-Setup-1.1.5.exe
+sha512: /eF7ZO4mqX992FELigY0b7qsTkB58HlPyTKA4kEgXOz577EXUseMi39UNQQDaGTGjm8+QUFlW2Pzxw9itctYKQ==
+releaseDate: '2026-12-13T00:23:38.725Z'
